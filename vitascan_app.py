@@ -145,11 +145,9 @@ def run_screening(y: np.ndarray, sr: int) -> None:
             "rule out illness — seek care if you have symptoms."
         )
 
-    chart = pd.DataFrame(
-        {"Class": [label.capitalize() for label in labels],
-         "Model confidence": probas}
-    ).set_index("Class")
-    st.bar_chart(chart, y="Model confidence")
+    for label, proba in zip(labels, probas):
+        st.write(f"**{label.capitalize()}** — {proba:.0%}")
+        st.progress(float(proba))
     st.caption(
         "Confidence shows how the model weighted the classes for this clip; "
         "it is not a probability of illness."
