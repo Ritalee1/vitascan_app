@@ -11,7 +11,7 @@ support early respiratory screening in low-resource or remote settings.
 
 ## Try it
 
-- **Live demo:** https://vitascanapp-8dpncyrrtblsrghymswdtw.streamlit.app/
+- **Live demo:** https://vitascan-ritalee.streamlit.app/
 - Or click **"Try a synthetic sample clip"** in the app to see the workflow
   without recording anything. The sample is synthetic and carries no
   health meaning.
